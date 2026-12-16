@@ -47,8 +47,8 @@
 
 ## 内容来源
 
-- **14 篇论文**：依据 ORCID 公开记录 `0000-0002-2292-3696` 逐篇核对（含 DOI / PubMed）。ORCID 私有链接 `/my-orcid?orcid=...` 已统一换成公开地址 `https://orcid.org/0000-0002-2292-3696`。
-- **2026-12-16 更正**：移除了 ORCID 中误关联的 *Bioinformatics Analysis of the Prognostic Significance of VPS16...*（DOI 10.1155/2023/2501596，PMID 37124933）——该文作者 Kai Zhang 单位为武汉大学中南医院，与本人不符。ORCID 公开记录目前仍收录该条（15 条），需本人在 ORCID 中自行移除；主页只展示核对后的 14 篇。
+- **15 篇论文**：与 ORCID 公开记录 `0000-0002-2292-3696` 保持一致（含 DOI / PubMed）。ORCID 私有链接 `/my-orcid?orcid=...` 已统一换成公开地址 `https://orcid.org/0000-0002-2292-3696`。
+- **2026-12-16 说明**：曾就 *Bioinformatics Analysis of the Prognostic Significance of VPS16...*（DOI 10.1155/2023/2501596，PMID 37124933）的作者同名问题做过核对；按用户最终决定，主页与 ORCID 保持一致，仍收录该篇（15 篇）。
 - **单位**：中国医学科学院肿瘤医院 · 肝胆外科（本人提供）。
 - **教育 / 工作经历 / 技能**：来自 `简历.docx`。**手机号、年龄、婚姻状况等隐私信息未发布在公网上**。
 - **CCI 2025 受邀报告**：来自年会邀请函与会议沟通记录，2025.11.22 南京、15 分钟；29 页讲义放在 `files/KaiZhang-TTE-CCI2025.pptx`。
